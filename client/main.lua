@@ -159,7 +159,7 @@ function StartRadarControlHudThread()
         while true do
             if (not loaded) then return end
             Wait(1000)
-            if ((IsRadarHidden()) or (not ApiCalls.APIShowOn) or (NetworkIsInSpectatorMode()) or (IsHudHidden())) then
+            if ((not ApiCalls.APIShowOn) or (NetworkIsInSpectatorMode())) then
                 NUIEvents.ShowHUD(false);
             else
                 NUIEvents.ShowHUD(true);
