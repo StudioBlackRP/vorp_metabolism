@@ -1,16 +1,16 @@
 Config = {
-  DevMode = false,
+  DevMode = true,
   Langs = "en",                        -- Set the language for your script (you can change this if you support multiple languages).
 
   UseMetabolism = true,                -- Enable/disable metabolism system. If true, metabolism effects like stamina and hunger will affect players.
 
-  EveryTimeStatusDown = 3600,          -- Time interval (in milliseconds) for status drop (3.6 seconds).
-  HowAmountThirstWhileRunning = 3,     -- How much thirst decreases while running (value decreases every 3.6 seconds).
-  HowAmountHungerWhileRunning = 2,     -- How much hunger decreases while running.
-  HowAmountThirst = 2,                 -- How much thirst decreases while not running (idle state).
+  EveryTimeStatusDown = 10000,         -- Time interval (in milliseconds) for status drop (3.6 seconds).
+  HowAmountThirstWhileRunning = 1,     -- How much thirst decreases while running (value decreases every 3.6 seconds).
+  HowAmountHungerWhileRunning = 1,     -- How much hunger decreases while running.
+  HowAmountThirst = 1,                 -- How much thirst decreases while not running (idle state).
   HowAmountHunger = 1,                 -- How much hunger decreases while not running (idle state).
-  HowAmountMetabolismWhileRunning = 4, -- How much metabolism decreases while running.
-  HowAmountMetabolism = 2,             -- How much metabolism decreases while not running (idle state).
+  HowAmountMetabolismWhileRunning = 1, -- How much metabolism decreases while running.
+  HowAmountMetabolism = 1,             -- How much metabolism decreases while not running (idle state).
 
   FirstHungerStatus = 1000,            -- Starting value for hunger (1000 is full).
   FirstThirstStatus = 1000,            -- Starting value for thirst (1000 is full).
@@ -32,20 +32,20 @@ Config = {
 
   ItemsToUse = {
     {
-      Name = "whisky",                      -- The spawn code or identifier for this item.
-      Thirst = 500,                         -- How much this item replenishes the player's thirst.
-      Hunger = 0,                           -- How much this item replenishes the player's hunger.
-      Metabolism = 150,                     -- How much metabolism is affected (positive or negative).
-      Stamina = 50,                         -- How much stamina is affected by consuming this item.
-      InnerCoreHealth = 50,                 -- Effect on the player's inner core health.
-      OuterCoreHealth = 25,                 -- Effect on the player's outer core health.
-      PropName = "s_inv_whiskey02x",        -- The in-game prop model to display when using this item.
-      Animation = "drink",                  -- The animation the player will use when consuming this item drink/coffee/eat/stew/syringe/bandage
-      Effect = "PlayerDrunkSaloon1",        -- The visual effect applied to the player. This is the 'drunk' effect. For more effects, see the linked URL below.
-      EffectDuration = 1,                   -- Duration of the effect in minutes (this script converts 1 to 60 seconds).
-      GiveBackItemLabel = "Empty Bottle",   -- The display name of the GiveBackItem.
-      GiveBackItem = "empty_bottle",        -- The item given back to the player after using (e.g., an empty bottle after drinking whisky). (If you dont want just leave blank GiveBackItem = "")
-      GiveBackItemAmount = 1                -- The amount of given back item
+      Name = "whisky",                    -- The spawn code or identifier for this item.
+      Thirst = 500,                       -- How much this item replenishes the player's thirst.
+      Hunger = 0,                         -- How much this item replenishes the player's hunger.
+      Metabolism = 150,                   -- How much metabolism is affected (positive or negative).
+      Stamina = 50,                       -- How much stamina is affected by consuming this item.
+      InnerCoreHealth = 50,               -- Effect on the player's inner core health.
+      OuterCoreHealth = 25,               -- Effect on the player's outer core health.
+      PropName = "s_inv_whiskey02x",      -- The in-game prop model to display when using this item.
+      Animation = "drink",                -- The animation the player will use when consuming this item drink/coffee/eat/stew/syringe/bandage
+      Effect = "PlayerDrunkSaloon1",      -- The visual effect applied to the player. This is the 'drunk' effect. For more effects, see the linked URL below.
+      EffectDuration = 1,                 -- Duration of the effect in minutes (this script converts 1 to 60 seconds).
+      GiveBackItemLabel = "Empty Bottle", -- The display name of the GiveBackItem.
+      GiveBackItem = "empty_bottle",      -- The item given back to the player after using (e.g., an empty bottle after drinking whisky). (If you dont want just leave blank GiveBackItem = "")
+      GiveBackItemAmount = 1              -- The amount of given back item
     },
     {
       Name = "wine",
